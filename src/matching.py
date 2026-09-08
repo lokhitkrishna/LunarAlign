@@ -124,3 +124,4 @@ if __name__ == "__main__":
         print(f"Extracted point pairs: {len(src_pts)}")
     else:
         print("Test images not found.")
+

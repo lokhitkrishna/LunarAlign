@@ -1,6 +1,25 @@
-node_modules/
-bower_components/
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Environments
+.env
+.venv
+env/
+venv/
+
+# Project Generated Artifacts & Processed Data
+data/processed/
+results/
 *.log
 
+# Build & Distribution
 build/
 dist/
+node_modules/
+
+# Editor
+.vscode/
+.idea/
